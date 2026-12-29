@@ -12,10 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1b2c22;--paper:#fff;--sky:#f7d9a6;--sun:#fff3cf;--far:#c98a4a;--mid:#a9752f;--lawn:#a7a044;--lawn2:#98923a;--tree:#d9622b;--tree2:#e9992f;--tree3:#b8402a;--roof:#4a4f5c;--drive:#a9a294;--act:#a8401d;--tint:#fdeed2}
-[data-s=spring]{--sky:#cdeaea;--sun:#fffbe0;--far:#9cc7a0;--mid:#86b878;--lawn:#8ec35a;--lawn2:#80b64f;--tree:#f3b3c6;--tree2:#f9d3dd;--tree3:#a9cf74;--act:#a83260;--tint:#e4f4ec}
-[data-s=summer]{--sky:#a5daf5;--sun:#fff0a6;--far:#6fae7c;--mid:#4f9a5a;--lawn:#58ac48;--lawn2:#4b9d3d;--tree:#2f7f45;--tree2:#43954f;--tree3:#246b3b;--act:#1d6a38;--tint:#e2f3dc}
-[data-s=winter]{--sky:#d3dff0;--sun:#fff;--far:#b6c6dc;--mid:#cbd8e8;--lawn:#f6f9fd;--lawn2:#edf2f9;--tree:#8b8f9d;--tree2:#a1a5b2;--tree3:#767b8b;--roof:#f6f9fd;--drive:#5b606c;--act:#27528f;--tint:#e6edf7}
+:root{--ink:#1b2c22;--paper:#fff;--panel:#f0a63c;--act:#a8401d;--tint:#fdeed2}
+[data-s=spring]{--panel:#f4b6c5;--act:#a02a55;--tint:#fbe9ee}[data-s=summer]{--panel:#9ed36a;--act:#1d6a38;--tint:#e8f5dc}[data-s=winter]{--panel:#bcd6ee;--act:#1f5388;--tint:#e6eff8}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 Gabarito,system-ui,sans-serif}
 a{color:inherit}h1,h2,h3{margin:0;font-weight:900;line-height:.98;letter-spacing:-.03em;text-wrap:balance}
@@ -23,18 +21,14 @@ a{color:inherit}h1,h2,h3{margin:0;font-weight:900;line-height:.98;letter-spacing
 .wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
 .concept{background:var(--ink);color:#e2ece5;font-size:.85rem;text-align:center;padding:9px 16px;position:relative;z-index:3}
 .concept a{color:#ffd37a;font-weight:700;display:inline-block;padding:12px 0;margin:-12px 0}
-.hero{position:relative;height:760px;overflow:hidden;background:var(--sky);transition:background .7s}
-.hero>svg{position:absolute;inset:0;width:100%;height:100%}
-.hero svg [class]{transition:fill .7s}
-.a{fill:var(--sun)}.b{fill:var(--far)}.c{fill:var(--mid)}.d{fill:var(--lawn)}.e{fill:var(--lawn2)}.t1{fill:var(--tree)}.t2{fill:var(--tree2)}.t3{fill:var(--tree3)}.rf{fill:var(--roof)}.dr{fill:var(--drive)}
-.only{opacity:0;transition:opacity .6s}[data-s=winter] .only.w,[data-s=spring] .only.sp,[data-s=summer] .only.su,[data-s=fall] .only.fa{opacity:1}
-[data-s=winter] .crown{opacity:0}.crown{transition:opacity .5s}
-.nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0}
+.hero{position:relative;height:670px;overflow:hidden;background:var(--panel);transition:background .6s}
+.pic{position:absolute;top:0;right:0;bottom:0;width:56%}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}.pic img.on{opacity:1}
+.top{position:relative;z-index:2;background:#fff}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0}
 .brand{font-weight:900;font-size:1.45rem;letter-spacing:-.03em;text-decoration:none}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:500}.nav ul a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.nav ul a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;background:var(--ink);color:#fff;font:700 1.05rem/1 Gabarito,sans-serif;text-decoration:none;border:0;cursor:pointer}.btn:hover{background:#2f4a3a}
-.copy{position:relative;z-index:2;padding-top:14px;max-width:600px}
-.copy h1{font-size:clamp(3rem,6.2vw,5.1rem)}.copy p{font-size:1.25rem;max-width:34ch;margin:18px 0 0;font-weight:500}
+.copy{position:relative;z-index:2;padding-top:56px;max-width:min(500px,41%)}
+.copy h1{font-size:clamp(2.9rem,5.3vw,4.5rem)}.copy p{font-size:1.25rem;max-width:34ch;margin:18px 0 0;font-weight:500}
 .seasons{position:absolute;z-index:3;left:0;right:0;bottom:24px}
 .seasons .wrap>div{display:inline-flex;background:#fff;border-radius:18px;padding:6px;gap:4px;max-width:100%}
 .seasons button{min-height:52px;padding:0 24px;border:0;border-radius:13px;background:none;color:var(--ink);font:700 1.1rem/1 Gabarito,sans-serif;cursor:pointer}
@@ -42,7 +36,7 @@ a{color:inherit}h1,h2,h3{margin:0;font-weight:900;line-height:.98;letter-spacing
 .jobs{background:var(--tint);padding:88px 0;transition:background .7s}
 h2{font-size:clamp(2.3rem,5vw,3.9rem)}
 .jobs .g{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
-.jobs .g>div>p{font-size:1.15rem;max-width:34ch;margin:18px 0 0}
+.jobs .g>div>p{font-size:1.15rem;max-width:34ch;margin:18px 0 0}.jobs img{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:18px;margin-top:28px}
 .job{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:22px 0;border-bottom:2px solid color-mix(in srgb,var(--ink) 18%,transparent)}.job:first-child{padding-top:0}
 .job h3{font-size:1.5rem;letter-spacing:-.02em}.job b{font-size:1.3rem;color:var(--act)}.job p{margin:4px 0 0;grid-column:1/-1;max-width:52ch}
 .year{padding:88px 0}.year .lead{max-width:50ch;font-size:1.15rem;margin:16px 0 36px}
@@ -57,42 +51,20 @@ h2{font-size:clamp(2.3rem,5vw,3.9rem)}
 footer{padding:34px 0;font-size:.95rem}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:900px){.jobs .g,.plan .g{grid-template-columns:1fr;gap:36px}}
 @media (max-width:620px){.nav{flex-wrap:wrap;gap:2px 16px;padding:12px 0 0}.nav nav{order:3;width:100%}.nav ul{gap:20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}.nav .btn{min-height:44px;padding:0 16px;font-size:.98rem}
- .hero{height:760px}.hero>svg{top:auto;height:430px;overflow:visible}.hero .a{display:none}.copy{padding-top:18px}.copy p{font-size:1.1rem}.seasons .wrap>div{display:flex}.seasons button{flex:1;padding:0 4px;font-size:1rem}.jobs,.year,.plan{padding:64px 0}.card{padding:24px}}
-@media (prefers-reduced-motion:no-preference){.fall1{animation:fall 9s linear infinite}.fall2{animation:fall 13s linear -6s infinite}@keyframes fall{from{transform:translateY(-760px)}to{transform:translateY(760px)}}}
-@media (prefers-reduced-motion:reduce){.fall2{display:none}*{transition:none!important}}
+ .hero{height:auto}.pic{position:relative;width:100%;height:330px;margin-top:26px}.copy{max-width:none!important}.copy{padding-top:18px}.copy p{font-size:1.1rem}.seasons .wrap>div{display:flex}.seasons button{flex:1;padding:0 4px;font-size:1rem}.jobs,.year,.plan{padding:64px 0}.card{padding:24px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body data-s="fall">
 <div class="concept">Concept site · Long Acre is a fictional yard care company · Designed by <a href="/portfolio.html#concepts" target="_top">Crawford Web Design</a></div>
+<div class="top"><header class="wrap nav"><a class="brand" href="#top">Long Acre</a><nav aria-label="Main"><ul><li><a href="#jobs">Services</a></li><li><a href="#year">The year</a></li><li><a href="#plan">Price it</a></li></ul></nav><a class="btn" href="#plan">Price my yard</a></header></div>
 <div class="hero" id="top">
-  <svg viewBox="0 0 1280 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-    <circle class="a" cx="1110" cy="150" r="64"/>
-    <path class="b" d="M0 500Q180 420 400 470T820 440T1280 430V760H0Z"/>
-    <g id="far"></g>
-    <path class="c" d="M0 540Q300 480 640 520T1280 490V760H0Z"/>
-    <path class="d" d="M0 590Q360 540 760 565T1280 560V760H0Z"/>
-    <g class="only su sp"><path class="e" d="M0 640Q400 580 800 598L1280 590V622Q700 612 0 690Z"/><path class="e" d="M0 735Q600 640 1280 652V700Q700 690 300 760H0Z"/></g>
-    <path class="dr" d="M862 556h64Q910 640 1010 760H760Q850 640 862 556Z"/>
-    <g class="only w" fill="#fff"><path d="M850 562Q838 650 740 760H690Q800 650 832 566Z"/><path d="M936 560Q930 640 1030 760H1090Q960 640 956 562Z"/></g>
-    <g id="t-back"></g>
-    <!-- brick farmhouse -->
-    <g><path d="M700 380h150v182H700z" fill="#b9573a"/><path d="M850 420h150v142H850z" fill="#a94c32"/>
-      <path class="rf" d="M684 388 775 276l91 112h-20l-71-86-71 86z"/><path d="M704 388 775 302l71 86z" fill="#b9573a"/><path class="rf" d="M846 424l24-58h118l28 58z"/>
-      <path d="M952 330h26v50h-26z" fill="#8d3e28"/><path class="rf" d="M948 324h34v10h-34z"/>
-      <g fill="#fdf7e6"><path d="M762 330h26v44h-26zq13-18 26 0z"/><path d="M718 412h36v50h-36zM796 412h36v50h-36zM718 490h36v50h-36zM936 446h40v48h-40z"/></g>
-      <g stroke="#6d2c1b" stroke-width="3"><path d="M736 412v50M718 437h36M814 412v50M796 437h36M736 490v50M718 515h36M956 446v48M936 470h40M775 326v48"/></g>
-      <path d="M798 488h34v74h-34z" fill="#23402f"/><circle cx="824" cy="526" r="3" fill="#ffd37a"/>
-      <path d="M858 500h70v62h-70z" fill="#fdf7e6"/><path d="M858 516h70M858 532h70M858 548h70" stroke="#cfc3a4" stroke-width="3"/></g>
-    <g id="t-front"></g>
-    <g stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"><path d="M1030 596v60M1090 594v60M1150 592v60M1210 590v60M1270 589v60M1016 612L1290 604M1016 634L1290 626"/></g>
-    <g class="only fa" id="leaves"></g><g class="only w" id="snow"></g><g class="only sp" id="bulbs"></g><g class="only su" id="beds"></g>
-  </svg>
-  <header class="wrap nav"><a class="brand" href="#top">Long Acre</a><nav aria-label="Main"><ul><li><a href="#jobs">Services</a></li><li><a href="#year">The year</a></li><li><a href="#plan">Price it</a></li></ul></nav><a class="btn" href="#plan">Price my yard</a></header>
   <div class="wrap"><div class="copy"><h1 id="h"></h1><p id="p"></p></div></div>
+  <div class="pic" id="pic"></div>
   <div class="seasons"><div class="wrap"><div role="group" aria-label="Choose a season" id="tabs"></div></div></div>
 </div>
 <main>
-<section class="jobs" id="jobs"><div class="wrap g"><div><h2 id="jh"></h2><p id="jp"></p></div><div id="list"></div></div></section>
+<section class="jobs" id="jobs"><div class="wrap g"><div><h2 id="jh"></h2><p id="jp"></p><img id="ji" src="/concepts/photos/job-winter.webp" alt="" loading="lazy"></div><div id="list"></div></div></section>
 <section class="year" id="year"><div class="wrap"><h2>One crew, all twelve months.</h2><p class="lead">You shouldn't need three different companies to look after one yard. Here's when we do what.</p><div class="cal" tabindex="0" aria-label="Yearly schedule"><div class="in" id="cal"></div></div></div></section>
 <section class="plan" id="plan"><div class="wrap g"><div><h2>Price your yard in ten seconds.</h2><p>Same amount every month, all year. No surprise bill after a big snowfall.</p></div>
  <form class="card" id="f"><label for="lot">Yard size <span id="lt"></span></label><input type="range" id="lot" min="1" max="8" value="3">
@@ -102,25 +74,15 @@ footer{padding:34px 0;font-size:.95rem}footer .wrap{display:flex;justify-content
 <footer><div class="wrap"><span>Long Acre Yard Care, a fictional company. (705) 555-0178. Prices are samples.</span><span>Concept design by <a href="/" target="_top">Crawford Web Design</a></span></div></footer>
 <script>
 (function(){
-var seed=9;function R(){seed=(seed*16807)%2147483647;return seed/2147483647}function $(i){return document.getElementById(i)}
-function tree(x,y,s){var b='#5d4030',o='<g transform="translate('+x+' '+y+') scale('+s+')"><path d="M-7 0L-4-90H4L8 0Z" fill="'+b+'"/><g stroke="'+b+'" stroke-width="5" fill="none" stroke-linecap="round"><path d="M0-70L-34-122M0-80L30-136M0-88V-160M-18-98L-44-104M16-108L42-114M0-120L-16-150"/></g>'+
- '<g class="crown"><circle class="t3" cx="-32" cy="-108" r="38"/><circle class="t3" cx="34" cy="-106" r="36"/><circle class="t1" cx="0" cy="-138" r="50"/><circle class="t1" cx="-28" cy="-122" r="32"/><circle class="t2" cx="16" cy="-152" r="27"/><circle class="t2" cx="-26" cy="-136" r="15"/><circle class="t2" cx="38" cy="-116" r="13"/></g><g class="only w" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M-3-78L-35-126M3-90L28-140M-19-102L-44-108M17-112L42-118"/></g></g>';return o}
-function pine(x,y,s){return'<g transform="translate('+x+' '+y+') scale('+s+')"><path d="M-4 0h8v-20h-8z" fill="#5d4030"/><path d="M0-130L-22-88h10L-32-50h13L-40-14H40L19-50h13L12-88h10Z" fill="#2c5a43"/><path class="only w" d="M0-130L-22-88Q-8-94 0-86T22-88ZM-32-50L-16-80Q0-66 16-80L32-50Q14-60 0-50T-32-50Z" fill="#fff"/></g>'}
-var i,s='';for(i=0;i<9;i++)s+=pine(30+i*62+R()*20,545+R()*14,.42+R()*.2);$('far').innerHTML=s;
-$('t-back').innerHTML=tree(640,572,1.15)+tree(1080,566,1.35)+pine(1020,566,1.05)+pine(1180,566,1.25);
-$('t-front').innerHTML=tree(1212,668,2)+tree(560,640,.95);
-function scat(n,f,c){var o='';for(var j=0;j<n;j++)o+=f(R()*1280,R()*760);return'<g class="'+c+'">'+o+'</g>'}
-var lc=['#d9622b','#e9992f','#b8402a'];function lf(x,y){return'<path d="M0-8Q8 0 0 9Q-8 0 0-8" fill="'+lc[R()*3|0]+'" transform="translate('+(x|0)+' '+(y|0)+') rotate('+(R()*360|0)+') scale('+(1+R()).toFixed(1)+')"/>'}
-function lr(x,y){return lf(660+x*.48,y)}var g='';for(i=0;i<130;i++)g+=lf(420+R()*860,600+R()*150);$('leaves').innerHTML=g+scat(16,lr,'fall1')+scat(16,lr,'fall2');
-function fl(x,y){return'<circle cx="'+(x|0)+'" cy="'+(y|0)+'" r="'+(2+R()*3.5).toFixed(1)+'" fill="#fff"/>'}$('snow').innerHTML=scat(70,fl,'fall1')+scat(70,fl,'fall2');
-function bed(cs){var o='';for(var j=0;j<46;j++){var x=1010+R()*270,y=664+R()*70;o+='<path d="M'+(x|0)+' '+(y|0)+'v18" stroke="#2f7f45" stroke-width="3"/><circle cx="'+(x|0)+'" cy="'+(y|0)+'" r="'+(5+R()*4|0)+'" fill="'+cs[R()*cs.length|0]+'"/>'}return o}
-$('bulbs').innerHTML=bed(['#f6cf3a','#fff','#e8527c']);$('beds').innerHTML=bed(['#e0452f','#ffb52e','#fff','#7b4fb5']);
+function $(i){return document.getElementById(i)}
+var A={spring:'Red tulips in a sunny garden',summer:'Two crew members mowing and trimming beside a brick house',fall:'A crew member blowing leaves off a wide lawn',winter:'A white house and spruce tree under deep snow'},J={spring:'A freshly cut fenced backyard',summer:'A push mower on long grass',fall:'A red rake on a pile of yellow leaves',winter:'A man clearing a path with a snow blower'};
+Object.keys(A).forEach(function(k){var im=new Image();im.src='/concepts/photos/season-'+k+'.webp';im.alt=A[k];im.dataset.k=k;im.style.objectPosition={spring:'35% 50%',summer:'62% 50%',fall:'66% 50%',winter:'72% 50%'}[k];$('pic').appendChild(im)});
 var S={
 spring:{n:'Spring',h:'The snow is gone. The mess isn\'t.',p:'We rake it out, edge it, feed it, and hand you back a yard.',jh:'Spring jobs',jp:'Book by the end of March and we\'ll have you done before the first mow.',j:[['Full yard cleanup','$220','Winter debris, dead growth and plow gravel off the lawn.'],['Aerate and overseed','$140','Opens up packed clay soil and fills the thin spots.'],['Bed edging and mulch','$95 a yard','Crisp edges, fresh mulch, fewer weeds in July.']]},
 summer:{n:'Summer',h:'Go to the cottage. We\'ve got the lawn.',p:'Same day every week, whether you\'re home or not.',jh:'Summer jobs',jp:'Mowing runs on a fixed day so you always know when to move the hose.',j:[['Weekly mowing','$48 a visit','Mow, trim and blow off the walks. We raise the deck in dry spells.'],['Hedges and shrubs','$75 an hour','Shaped by hand and hauled away the same day.'],['Garden beds','$60 a visit','Weeding, deadheading and a deep soak for new plants.']]},
 fall:{n:'Fall',h:'You own the trees. We\'ll own the leaves.',p:'Raked, bagged and hauled before the first snow buries them.',jh:'Fall jobs',jp:'Two visits usually does it: one at peak drop, one when the oaks finally give up.',j:[['Leaf removal','$160 a visit','Lawn, beds and window wells. Everything leaves with us.'],['Eavestrough cleaning','$130','Cleared by hand and flushed, with photos of anything that needs fixing.'],['Winter prep','$180','Cut back beds, wrap young trees and drain the outside taps.']]},
 winter:{n:'Winter',h:'Cleared before your coffee\'s done.',p:'Driveway and walks open by 7, every snowfall over five centimetres.',jh:'Winter jobs',jp:'We cap the route at 40 driveways so nobody waits until noon.',j:[['Driveway clearing','$450 a season','Plowed to the edge, including what the town plow leaves behind.'],['Walks and steps','$180 a season','Shovelled and salted by hand, with pet-safe salt if you ask.'],['Roof edge clearing','$150 a visit','Snow pulled back from the eaves to head off ice dams.']]}};
-function set(k){var s=S[k];document.body.dataset.s=k;$('h').textContent=s.h;$('p').textContent=s.p;$('jh').textContent=s.jh;$('jp').textContent=s.jp;$('list').innerHTML=s.j.map(function(j){return'<div class="job"><h3>'+j[0]+'</h3><b>'+j[1]+'</b><p>'+j[2]+'</p></div>'}).join('');[].forEach.call($('tabs').children,function(b){b.setAttribute('aria-pressed',b.dataset.k==k)})}
+function set(k){var s=S[k];document.body.dataset.s=k;$('h').textContent=s.h;$('p').textContent=s.p;$('jh').textContent=s.jh;$('ji').src='/concepts/photos/job-'+k+'.webp';$('ji').alt=J[k];[].forEach.call($('pic').children,function(m){m.classList.toggle('on',m.dataset.k==k);m.setAttribute('aria-hidden',m.dataset.k!=k)});$('jp').textContent=s.jp;$('list').innerHTML=s.j.map(function(j){return'<div class="job"><h3>'+j[0]+'</h3><b>'+j[1]+'</b><p>'+j[2]+'</p></div>'}).join('');[].forEach.call($('tabs').children,function(b){b.setAttribute('aria-pressed',b.dataset.k==k)})}
 Object.keys(S).forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=S[k].n;b.onclick=function(){set(k)};$('tabs').appendChild(b)});
 var mo=new Date().getMonth(),q=/[?&]season=(\w+)/.exec(location.search);set(q&&S[q[1]]?q[1]:mo<2||mo>10?'winter':mo<5?'spring':mo<8?'summer':'fall');
 var c='<span></span>'+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').map(function(m,i){return'<span class="m'+(i==mo?' now':'')+'">'+m+'</span>'}).join('');

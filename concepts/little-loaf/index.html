@@ -71,6 +71,8 @@ section{padding:100px 0}
 .steps div{background:#4a2f21;border-radius:18px;padding:18px 22px;display:flex;gap:16px;align-items:center}
 .steps b{font:700 1.8rem/1 Fraunces,serif;color:var(--butter);min-width:30px}
 
+.art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:34px}.trio img{width:100%;aspect-ratio:9/7;object-fit:cover;border-radius:20px}.photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 .about h2{font-size:clamp(2.2rem,4.5vw,3.6rem);margin-bottom:22px}
 .about p{color:var(--cocoa-2);font-size:1.08rem}
@@ -102,6 +104,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:99px;white-space:nowrap;background:#fff}
   section{padding:70px 0}
 }
+@media (max-width:600px){.trio{gap:8px}.trio img{aspect-ratio:3/4;border-radius:14px}}
 @media (max-width:480px){.nav > .btn{display:none}.sticker{width:96px;height:96px;font-size:.7rem}.sticker b{font-size:1.3rem}.nav .btn{padding:11px 16px;font-size:.9rem}}
 @media (prefers-reduced-motion:reduce){.strip span{animation:none}}
 </style>
@@ -130,17 +133,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         </div>
         <div class="open-now"><i></i>Open today until 3pm</div>
       </div>
-      <div class="art" aria-hidden="true">
-        <div class="sun"></div>
-        <svg viewBox="0 0 500 500">
-          <!-- loaf -->
-          <ellipse cx="250" cy="372" rx="180" ry="22" fill="#3b2418" opacity=".15"/>
-          <path d="M80 330c0-95 75-160 170-160s170 65 170 160c0 25-20 42-45 42H125c-25 0-45-17-45-42z" fill="#d98a3a"/>
-          <path d="M80 330c0-95 75-160 170-160s170 65 170 160c0 25-20 42-45 42H125c-25 0-45-17-45-42z" fill="none" stroke="#3b2418" stroke-width="6"/>
-          <path d="M150 250c25 10 40 30 45 55M230 215c25 15 40 40 42 70M310 230c22 15 33 38 34 62" fill="none" stroke="#fbf3e6" stroke-width="10" stroke-linecap="round"/>
-          <!-- steam -->
-          <path d="M210 150c-12-18 12-28 0-48M250 140c-12-18 12-28 0-48M290 150c-12-18 12-28 0-48" fill="none" stroke="#3b2418" stroke-width="5" stroke-linecap="round" opacity=".55"/>
-        </svg>
+      <div class="art">
+        <img src="/concepts/photos/loaves.webp" alt="Dark-crusted sourdough loaves cooling on a rack" fetchpriority="high">
         <div class="sticker"><span><b>Daily</b>baked fresh every morning</span></div>
       </div>
     </div>
@@ -154,6 +148,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <h2>Today's <em>bakes</em></h2>
         <p>Baked fresh every morning in small batches. When it's gone, it's gone, so order ahead to save yours.</p>
       </div>
+      <div class="trio"><img src="/concepts/photos/sourdough-cut.webp" alt="Sliced sourdough on a wooden board" loading="lazy"><img src="/concepts/photos/croissants.webp" alt="Glossy butter croissants on a tray" loading="lazy"><img src="/concepts/photos/cinnamon-buns.webp" alt="Glazed cinnamon buns from above" loading="lazy"></div>
       <div class="menu">
         <div class="item"><h3>Country sourdough<span class="tag">Bestseller</span></h3><span class="price">$9</span><p>48-hour ferment, crackly crust, open crumb.</p></div>
         <div class="item"><h3>Butter croissant</h3><span class="price">$4</span><p>Laminated by hand with real butter. Flaky, golden, messy in the best way.</p></div>
@@ -190,11 +185,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <p>Pull up a chair, grab a coffee, and stay a while.</p>
         <div class="badges"><span>Local Ontario flour</span><span>Baked daily</span><span>Vegan options</span></div>
       </div>
-      <div class="quote">
-        <span class="note">Sample review</span>
-        <p>"The sourdough is the best I've had outside of Toronto. We stop in every Saturday."</p>
-        <small>Placeholder review for this concept</small>
-      </div>
+      <img src="/concepts/photos/bakery-case.webp" alt="Breads and pastries in a bakery display case" class="photo" loading="lazy">
     </div>
   </section>
 
@@ -214,7 +205,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="card">
           <h3>Find us</h3>
           <p style="margin:0">123 Main Street<br>Alliston, Ontario</p>
-          <div class="map">Map goes here</div>
+          <p style="margin:14px 0 0">Two doors down from the library, with free parking behind the shop.</p>
         </div>
         <div class="card">
           <h3>Say hello</h3>
