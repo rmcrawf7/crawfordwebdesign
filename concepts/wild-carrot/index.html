@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wild Carrot Flower Shop | Concept site by Crawford Web Design</title>
+<meta name="description" content="A concept website for a fictional small-town florist, designed by Crawford Web Design in Alliston, Ontario.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://crawfordwebdesign.ca/concepts/wild-carrot/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2323402f'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-weight='700' font-size='34' fill='%23f7b7c5' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dfe7f3;--leaf:#23402f;--leaf-2:#3f6b4d;--ink:#17261d;--soft:#465a4e;--poppy:#cf3324;--white:#fff;--line:#b9c7dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+a{color:inherit}h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.02em;margin:0;text-wrap:balance}
+:focus-visible{outline:3px solid var(--poppy);outline-offset:3px}
+.wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.concept{background:var(--ink);color:#dfe7f3;font-size:.85rem;text-align:center;padding:9px 16px}
+.concept a{color:#f7b7c5;font-weight:600;display:inline-block;padding:12px 0;margin:-12px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0}
+.brand{font:400 1.5rem/1 "Young Serif",serif;text-decoration:none;letter-spacing:-.02em}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:500}
+.nav ul a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:6px;font:600 1rem/1 Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--poppy);color:#fff;transition:background .15s}
+.btn:hover{background:#ad2618}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.alt:hover{background:var(--ink);color:#fff}
+.hero{position:relative;height:660px;overflow:hidden}
+.hero svg{position:absolute;right:0;bottom:0;height:100%;width:100%}
+.hero .copy{position:relative;z-index:2;padding-top:64px;max-width:560px}
+.hero h1{font-size:clamp(3rem,6.4vw,5.5rem)}
+.hero p{font-size:1.18rem;color:var(--soft);max-width:36ch;margin:22px 0 28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.build{background:var(--leaf);color:#eef4ee;padding:96px 0}
+.build h2,.visit h2,.week h2{font-size:clamp(2.2rem,4.6vw,3.7rem)}
+.build .lead{color:#bfd2c3;max-width:48ch;margin:16px 0 44px;font-size:1.1rem}
+.bench{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.stage{background:#c9d8ec;border-radius:10px;overflow:hidden}
+.stage svg{display:block;width:100%;height:auto}
+fieldset{border:0;padding:0;margin:0 0 26px}legend{font-weight:600;padding:0;margin-bottom:10px}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;border-radius:6px;box-shadow:inset 0 0 0 1.5px #6d927a;font-weight:500}
+.opts input:checked+span{background:#fff;color:var(--ink);box-shadow:none}
+.opts input:focus-visible+span{outline:3px solid #f7b7c5;outline-offset:3px}
+.sw{display:flex}.sw i{width:16px;height:16px;border-radius:50%;margin-left:-5px;box-shadow:0 0 0 1.5px #fff}.sw i:first-child{margin-left:0}
+.note{width:100%;min-height:50px;font:inherit;border:0;border-radius:6px;padding:0 14px;background:#fff;color:var(--ink)}
+.total{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1.5px solid #4d7a5d;padding-top:22px}
+.total b{font:400 2.7rem/1 "Young Serif",serif;font-variant-numeric:tabular-nums}.total small{display:block;color:#bfd2c3;margin-top:4px}
+.done{margin:14px 0 0;color:#f7b7c5;min-height:1.6em}
+.week{padding:96px 0}
+.week .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.week .top p{max-width:40ch;margin:0;color:var(--soft)}
+.stems{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.stem{background:#fff;border-radius:10px;padding:0 0 20px;overflow:hidden}
+.stem svg{display:block;width:100%;height:230px;margin-bottom:18px}
+.stem h3{font-size:1.25rem;padding:0 18px}.stem p{margin:6px 0 0;padding:0 18px;color:var(--soft);font-size:.95rem;line-height:1.45}
+.visit{background:#f7b7c5;padding:80px 0}
+.visit .g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px}
+.visit dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 22px}.visit dt{font-weight:600}.visit dd{margin:0}
+.visit h3{font-size:1.35rem;margin-bottom:14px}.visit p{margin:0}
+footer{padding:34px 0;font-size:.92rem;color:var(--soft)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:900px){.bench,.visit .g{grid-template-columns:1fr;gap:36px}.stems{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+ .nav{flex-wrap:wrap;gap:6px 20px;padding:14px 0 6px}.nav nav{order:3;width:100%}.nav ul{gap:22px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+ .nav .btn{min-height:44px;padding:0 16px}
+ .hero{height:auto;padding-bottom:300px}.hero .copy{padding-top:28px}.hero svg{height:330px;width:100%}
+ .build,.week{padding:68px 0}}
+@media (prefers-reduced-motion:no-preference){.sway{animation:sway 7s ease-in-out infinite alternate;transform-box:view-box}@keyframes sway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.3deg)}}}
+</style>
+</head>
+<body>
+<div class="concept">Concept site · Wild Carrot is a fictional flower shop · Designed by <a href="/portfolio.html#concepts" target="_top">Crawford Web Design</a></div>
+<header class="wrap nav">
+  <a class="brand" href="#top">Wild Carrot</a>
+  <nav aria-label="Main"><ul><li><a href="#build">Build a bouquet</a></li><li><a href="#week">In the cooler</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+  <a class="btn" href="#build">Order flowers</a>
+</header>
+<main id="top">
+  <section class="hero">
+    <svg id="field" viewBox="0 0 1280 660" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"></svg>
+    <div class="wrap"><div class="copy">
+      <h1>Flowers that look picked, not packaged.</h1>
+      <p>Loose, seasonal bouquets from our shop in Tottenham. Order by noon and we'll deliver the same day.</p>
+      <div class="row"><a class="btn" href="#build">Build a bouquet</a><a class="btn alt" href="#week">See what's in</a></div>
+    </div></div>
+  </section>
+  <section class="build" id="build"><div class="wrap">
+    <h2>Build yours</h2>
+    <p class="lead">Choose a size, a colour mood and a wrap. The bouquet and the price change as you go.</p>
+    <div class="bench">
+      <div class="stage"><svg id="bouquet" viewBox="0 0 560 600" role="img" aria-label="Preview of your bouquet"></svg></div>
+      <form id="f">
+        <fieldset><legend>Size</legend><div class="opts">
+          <label><input type="radio" name="size" value="s"><span>Posy, $45</span></label>
+          <label><input type="radio" name="size" value="m" checked><span>Bouquet, $70</span></label>
+          <label><input type="radio" name="size" value="l"><span>Armful, $105</span></label></div></fieldset>
+        <fieldset><legend>Colour mood</legend><div class="opts" id="moods"></div></fieldset>
+        <fieldset><legend>Wrap</legend><div class="opts">
+          <label><input type="radio" name="wrap" value="#b98d5e" checked><span>Kraft paper</span></label>
+          <label><input type="radio" name="wrap" value="#f4f4f0"><span>White tissue</span></label>
+          <label><input type="radio" name="wrap" value="#2c4a7c"><span>Blue linen, +$8</span></label></div></fieldset>
+        <fieldset><legend><label for="to">Name for the tag</label></legend><input class="note" id="to" maxlength="14" value="Nana" autocomplete="off"></fieldset>
+        <div class="total"><div><b id="price">$70</b><small id="stems">12 stems, delivery included in town</small></div><button class="btn">Add to order</button></div>
+        <p class="done" id="done" role="status"></p>
+      </form>
+    </div></div></section>
+  <section class="week" id="week"><div class="wrap">
+    <div class="top"><h2>In the cooler this week</h2><p>Sold by the stem if you'd rather arrange your own. Stock changes every Tuesday and Friday.</p></div>
+    <div class="stems" id="cooler"></div></div></section>
+  <section class="visit" id="visit"><div class="wrap g">
+    <h2>Come smell everything.</h2>
+    <div><h3>Hours</h3><dl><dt>Tue to Fri</dt><dd>9 to 5:30</dd><dt>Saturday</dt><dd>9 to 4</dd><dt>Sun, Mon</dt><dd>Closed</dd></dl></div>
+    <div><h3>Find us</h3><p>12 Example Street, Tottenham<br>(705) 555-0119<br>hello@wildcarrot.example</p></div></div></section>
+</main>
+<footer><div class="wrap"><span>Wild Carrot, a fictional flower shop</span><span>Concept design by <a href="/" target="_top">Crawford Web Design</a></span></div></footer>
+<script>
+(function(){
+var seed=7;function R(){seed=(seed*16807)%2147483647;return seed/2147483647}
+function n(v){return Math.round(v*10)/10}
+function mix(a,b,t){function p(h){return[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)})}var x=p(a),y=p(b);return'#'+x.map(function(v,i){return('0'+Math.round(v+(y[i]-v)*t).toString(16)).slice(-2)}).join('')}
+function petal(l,w,c,rot,o){return'<path d="M0 0C'+n(-w)+' '+n(-l*.3)+' '+n(-w*.95)+' '+n(-l)+' 0 '+n(-l)+'C'+n(w*.95)+' '+n(-l)+' '+n(w)+' '+n(-l*.3)+' 0 0" fill="'+c+'" transform="rotate('+n(rot)+')"'+(o||'')+'/>'}
+var F={
+ cosmos:function(r,c){var s='',i,d=mix(c,'#3a0f1c',.18);for(i=0;i<8;i++)s+=petal(r*(.94+R()*.1),r*.42,i%2?c:mix(c,'#ffffff',.14),i*45+R()*8);
+  for(i=0;i<8;i++)s+='<path d="M0 '+n(-r*.25)+'V'+n(-r*.72)+'" stroke="'+d+'" stroke-width="'+n(r*.022)+'" stroke-linecap="round" transform="rotate('+(i*45+4)+')"/>';
+  s+='<circle r="'+n(r*.2)+'" fill="#e9a91f"/>';for(i=0;i<14;i++){var a=i*2.4,q=r*.045*Math.sqrt(i);s+='<circle cx="'+n(Math.cos(a)*q)+'" cy="'+n(Math.sin(a)*q)+'" r="'+n(r*.026)+'" fill="#8a5410"/>'}return s},
+ ranunculus:function(r,c){var s='',k,i,L=6;for(k=0;k<L;k++){var q=r*(1-k*.155),m=9-k;for(i=0;i<m;i++){var a=i/m*6.283+k*.6,cr=q*.46;s+='<circle cx="'+n(Math.cos(a)*(q-cr))+'" cy="'+n(Math.sin(a)*(q-cr))+'" r="'+n(cr)+'" fill="'+mix(c,k%2?'#ffffff':'#5a0f1e',k%2?.16:.05+k*.035)+'" stroke="'+mix(c,'#4a0d1a',.28)+'" stroke-width="'+n(r*.016)+'"/>'}}
+  return s+'<circle r="'+n(r*.13)+'" fill="#7d9a4a"/>'},
+ poppy:function(r,c){var s='',i;for(i=0;i<4;i++)s+=petal(r*1.02,r*.95,i%2?mix(c,'#ffffff',.12):c,i*90+20);
+  for(i=0;i<20;i++)s+='<path d="M0 0V'+n(-r*.33)+'" stroke="#1d1420" stroke-width="'+n(r*.025)+'" transform="rotate('+i*18+')"/>';return s+'<circle r="'+n(r*.17)+'" fill="#7d9a4a"/><circle r="'+n(r*.07)+'" fill="#3f5a2a"/>'},
+ lace:function(r){var s='',i,j;for(i=0;i<19;i++){var a=i*2.4,q=r*.2*Math.sqrt(i),x=Math.cos(a)*q,y=Math.sin(a)*q*.8;s+='<path d="M0 '+n(r*.5)+'L'+n(x)+' '+n(y)+'" stroke="#6f9363" stroke-width="'+n(r*.02)+'"/>'}
+  for(i=0;i<19;i++){a=i*2.4;q=r*.2*Math.sqrt(i);x=Math.cos(a)*q;y=Math.sin(a)*q*.8;for(j=0;j<11;j++){var b=j*2.4,p=r*.045*Math.sqrt(j);s+='<circle cx="'+n(x+Math.cos(b)*p)+'" cy="'+n(y+Math.sin(b)*p)+'" r="'+n(r*.036)+'" fill="'+(j%3?'#ffffff':'#edf1e4')+'"/>'}}return s},
+ allium:function(r,c){var s='',i;for(i=0;i<70;i++){var a=i*2.4,q=r*Math.sqrt(i/70),x=n(Math.cos(a)*q),y=n(Math.sin(a)*q);s+='<path d="M0 0L'+x+' '+y+'" stroke="'+mix(c,'#23402f',.35)+'" stroke-width="'+n(r*.014)+'"/><circle cx="'+x+'" cy="'+y+'" r="'+n(r*.085)+'" fill="'+mix(c,i%2?'#ffffff':'#2a1650',.14)+'"/>'}return s}};
+function leaf(l,c,rot){return petal(l,l*.24,c,rot)}
+function spray(x1,y1,x2,y2,sz){var s='',i,N=7,ang=Math.atan2(y2-y1,x2-x1)*57.3+90;for(i=2;i<=N;i++){var t=i/N,x=x1+(x2-x1)*t,y=y1+(y2-y1)*t,c=i%2?'#3f6b4d':'#5b8a62';s+='<g transform="translate('+n(x)+' '+n(y)+') rotate('+n(ang)+')">'+leaf(sz,c,-52)+leaf(sz,mix(c,'#ffffff',.1),52)+(i==N?leaf(sz,c,0):'')+'</g>'}
+ return'<path d="M'+n(x1)+' '+n(y1)+'L'+n(x2)+' '+n(y2)+'" stroke="#3f6b4d" stroke-width="3"/>'+s}
+var M={poppy:{t:'Poppy field',c:['#d83a28','#f08a3c','#f7b7c5']},butter:{t:'Butter',c:['#f6cf55','#fff1b8','#f2a23a']},dusk:{t:'Dusk',c:['#7b5ab8','#d77fa8','#3f56a6']},blush:{t:'Blush',c:['#f3a6b8','#fbe0e2','#d9607e']}};
+var K=['ranunculus','cosmos','lace','poppy','allium'];
+/* hero field */
+(function(){var pts=[[560,470,46,'lace'],[655,390,64,'cosmos','#f7b7c5'],[742,515,72,'poppy','#d83a28'],[800,300,74,'lace'],[905,420,92,'ranunculus','#ef7d9a'],[985,235,84,'cosmos','#f6cf55'],[1075,385,104,'poppy','#d83a28'],[1130,150,66,'allium','#7b5ab8'],[1205,290,78,'lace'],[1215,505,88,'ranunculus','#f2a23a'],[850,585,62,'allium','#7b5ab8'],[1010,560,74,'cosmos','#ffffff'],[640,585,54,'ranunculus','#f7c948'],[520,610,40,'cosmos','#d9607e']],s='',g='';
+ pts.forEach(function(p,i){var bx=p[0]+(640-p[0])*.04+(R()-.5)*50;g+='<path d="M'+n(bx)+' 670Q'+n(p[0]+20)+' '+n(p[1]+130)+' '+p[0]+' '+p[1]+'" fill="none" stroke="#3f6b4d" stroke-width="5"/>'+(i%2?spray(bx+20,680,p[0]+70,p[1]+80,34):'')});
+ pts.forEach(function(p){s+='<g transform="translate('+p[0]+' '+p[1]+')">'+F[p[3]](p[2],p[4]||'#ffffff')+'</g>'});
+ document.getElementById('field').innerHTML='<g class="sway" style="transform-origin:900px 700px">'+g+s+'</g>'})();
+/* bouquet */
+var f=document.getElementById('f'),box=document.getElementById('bouquet');
+document.getElementById('moods').innerHTML=Object.keys(M).map(function(k,i){return'<label><input type="radio" name="mood" value="'+k+'"'+(i?'':' checked')+'><span><b class="sw">'+M[k].c.map(function(c){return'<i style="background:'+c+'"></i>'}).join('')+'</b>'+M[k].t+'</span></label>'}).join('');
+function esc(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function draw(){seed=11;var S={s:[7,45,.8],m:[12,70,1],l:[19,105,1.13]}[f.size.value],m=M[f.mood.value].c,w=f.wrap.value,N=S[0],z=S[2],heads=[],g='',h='',i;
+ for(i=0;i<N;i++){var a=i*2.4+.5,q=Math.sqrt((i+.3)/N);heads.push([280+Math.cos(a)*q*165*z,235+Math.sin(a)*q*125*z,K[i%5],m[i%3]])}
+ for(i=0;i<9;i++){var t=-1.35+i*2.7/8;g+=spray(280,440,280+Math.sin(t)*225*z,250-Math.cos(t)*195*z,30*z)}
+ heads.sort(function(a,b){return a[1]-b[1]});
+ heads.forEach(function(p){g+='<path d="M280 440L'+n(p[0])+' '+n(p[1])+'" stroke="#3f6b4d" stroke-width="4"/>';h+='<g transform="translate('+n(p[0])+' '+n(p[1])+')">'+F[p[2]](({lace:52,allium:42,poppy:56,cosmos:52,ranunculus:54})[p[2]],p[3])+'</g>'});
+ var d=mix(w,'#1a1a1a',.16),l=mix(w,'#ffffff',.18),o=130*z;
+ for(i=-4;i<5;i++)g+='<path d="M280 470L'+(280+i*11)+' 575" stroke="#4d7a52" stroke-width="6" stroke-linecap="round"/>';
+ h+='<path d="M'+(280-o)+' 318Q280 400 '+(280+o)+' 318L306 498Q280 508 254 498Z" fill="'+w+'"/><path d="M'+(280-o)+' 318Q250 385 300 392L272 503L254 498Z" fill="'+l+'"/><path d="M'+(280+o)+' 318Q300 372 262 396L290 503L306 498Z" fill="'+d+'" opacity=".55"/>'+
+ '<path d="M250 470Q280 482 310 470L312 488Q280 500 248 488Z" fill="#cf3324"/><path d="M280 480q-46-34-52-6q4 22 52 6q46-34 52-6q-4 22-52 6" fill="#cf3324"/>';
+ var to=esc(f.to.value.trim());if(to)h+='<g transform="translate(352 470) rotate(9)"><path d="M-40-4L0-2" stroke="#17261d" stroke-width="2"/><path d="M0-24H128a5 5 0 0 1 5 5V19a5 5 0 0 1-5 5H0L-12 0Z" fill="#fff"/><circle cx="2" r="4" fill="#c9d8ec"/><text x="70" y="8" text-anchor="middle" font-family="Young Serif,serif" font-size="'+(to.length>9?15:21)+'" fill="#17261d">'+to+'</text></g>';
+ box.innerHTML=g+h;document.getElementById('price').textContent='$'+(S[1]+(w=='#2c4a7c'?8:0));document.getElementById('stems').textContent=N+' stems, delivery included in town'}
+f.to=document.getElementById('to');f.addEventListener('input',function(){document.getElementById('done').textContent='';draw()});
+f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('done').textContent='Added. On a real shop this would go to checkout.'});draw();
+/* cooler */
+seed=5;document.getElementById('cooler').innerHTML=[['ranunculus','#ef7d9a','Ranunculus','$4 a stem. Opens for a full week.'],['lace','','Wild carrot','$3 a stem. Our namesake.'],['poppy','#d83a28','Poppy','$5 a stem. Sear the ends, we will show you.'],['cosmos','#f6cf55','Cosmos','$3 a stem. Light and leggy.'],['allium','#7b5ab8','Allium','$6 a stem. Dries beautifully.']].map(function(p,i){return'<div class="stem"><svg viewBox="0 0 200 230" aria-hidden="true"><path d="M100 230V100" stroke="#3f6b4d" stroke-width="5"/><g transform="translate(100 200)">'+leaf(56,'#3f6b4d',i%2?48:-48)+'</g><g transform="translate(100 98)">'+F[p[0]](66,p[1]||'#ffffff').replace(/#ffffff/g,p[0]=='lace'?'#cfdcc4':'#ffffff')+'</g></svg><h3>'+p[2]+'</h3><p>'+p[3]+'</p></div>'}).join('');
+})();
+</script>
+</body>
+</html>
